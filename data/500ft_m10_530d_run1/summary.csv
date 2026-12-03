@@ -1,0 +1,2 @@
+launch,missile,launcher,launch_alt_ft,launch_mach,target,target_range_nmi,peak_mach,peak_kt,time_to_peak_s,peak_alt_ft,mach_10s,kt_10s,mach_20s,kt_20s,mach_30s,kt_30s,flight_time_s,csv
+1,Matra Super 530D,M-2000C,495,0.99,Tu-22M3,5.0,2.22,1469,10.5,283,2.21,1461,1.07,706,0.77,511,45.0,missile1_MatraSuper530D.csv

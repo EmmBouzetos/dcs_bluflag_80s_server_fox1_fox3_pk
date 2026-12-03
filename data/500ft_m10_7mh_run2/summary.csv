@@ -1,0 +1,2 @@
+launch,missile,launcher,launch_alt_ft,launch_mach,target,target_range_nmi,peak_mach,peak_kt,time_to_peak_s,peak_alt_ft,mach_10s,kt_10s,mach_20s,kt_20s,mach_30s,kt_30s,flight_time_s,csv
+1,AIM-7MH,F-15C,502,1.0,Tu-22M3,6.2,2.01,1326,4.5,401,1.71,1129,1.13,747,0.84,554,46.1,missile1_AIM7MH.csv
